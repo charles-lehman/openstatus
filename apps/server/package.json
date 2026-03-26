@@ -28,10 +28,10 @@
     "@t3-oss/env-core": "0.7.1",
     "@unkey/api": "0.26.1",
     "@upstash/qstash": "2.6.2",
-    "hono": "4.5.3",
-    "nanoid": "5.0.7",
+    "hono": "4.12.7",
+    "nanoid": "5.1.7",
     "percentile": "1.6.0",
-    "validator": "13.12.0",
+    "validator": "13.15.22",
     "zod": "3.23.8"
   },
   "devDependencies": {
